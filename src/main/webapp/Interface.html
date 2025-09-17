@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</head>
+<style>
+ *{
+        margin: 0;
+        border: none;
+        padding: 0;
+    }
+      .A{
+        background-image:url(https://cdn.pixabay.com/photo/2019/08/11/13/44/payment-4399011_1280.jpg);
+        background-repeat: no-repeat;
+        background-size: 240vh 551px;
+        height: 551px;
+     }
+     
+   .sport{
+        display:flex;
+        justify-content: space-around;
+        padding-top: 50px;
+        padding-bottom: 5px;
+    }
+
+    .cricket{
+        width:15rem;
+        height:20rem;
+        color:black;
+        background-color: rgba(0,0,0,0.5);
+        border-radius: 30px;
+        padding-top: 30px;
+        padding-bottom: 50px;
+        font-size: 2rem;
+        font-weight: bold;
+        font-family: "PT Serif", serif;
+    }
+
+      .sport .cricket img{
+        width: 150px;
+        height: 150px;
+        padding-top:5px;
+        padding-bottom: 20px;
+        border-radius: 50px;
+        mix-blend-mode:darken;
+    }
+     
+     .cricket button{
+         padding-top:5px;
+         padding-bottom:5px;
+         padding-right:20px;
+         padding-left:20px;
+     }
+     
+     .ft{
+         width:15rem;
+        height:20rem;
+        color:black;
+        background-color: rgba(0,0,0,0.5);
+        border-radius: 30px;
+        padding-top: 15px;
+        padding-bottom: 30px;
+        font-size: 1.8rem;
+        font-weight: bold;
+        font-family: "PT Serif", serif;
+     }
+     
+        .ft img{
+        width: 140px;
+        height: 140px;
+        padding-top:5px;
+        padding-bottom: 20px;
+        border-radius: 50px;
+        mix-blend-mode:darken;
+    }
+     
+     .ft button{
+         padding-top:5px;
+         padding-bottom:5px;
+         padding-right:20px;
+         padding-left:20px;
+     }
+  
+     .logo{
+         padding-top: 8px;
+         font-weight: bold;
+         color:black;
+    }
+
+    .logo img{
+        mix-blend-mode:multiply;
+    }
+    
+    
+       .navbar{
+        margin-top:-50px;
+     }
+     .navbar ul{
+        display: flex;
+        text-align: justify;
+        list-style: none;
+        padding-left:1050px;
+
+    }
+    
+     .navbar ul li{
+        padding: 6px;        
+    }
+
+    .navbar ul li a{
+        text-decoration: none;/* anchor tag dene ke baad jo line ati he usko hatane ke liye */
+        color: black;
+        font-size: 1.2rem;
+        font-weight: bold;
+        font-family: "PT Serif", serif;
+    }
+</style>
+<body>
+<section class="A">
+<section>
+         <div class="logo">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN7M2DLJoCenyLBVx7dKXH7KIsiqhvVUGBZA&s" 
+         alt="" width="40" height="35">FUNDSFUL | ONLINE BANKING
+    </div>
+    <div class="navbar">
+           <nav>
+            <ul>
+                <li>
+                   <a href="Home.html">Home</a>
+                </li>
+                <li class="R">
+                   <a href="RegisterView.html" >Register</a> 
+                </li>
+                <li>
+                   <a href="AboutView.html">More</a>
+                </li>
+            </ul>
+        </nav>
+     </div>
+     
+</section>
+ <section>
+        <div class="sport">
+
+            <div class="ft">
+               <center>
+                  <p>FUND TRANSFER</p>
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlsp_BditU3Q-oyR2Bq6AfuRpat7qipSv-RA&s"><br>
+                     <a href="FundTransfer.html"><button type="button" class="btn btn-dark">Fund Transfer</button></a> 
+                </center>
+               </div>
+
+            <div class="ft">
+                <center>
+                    <p>MOBILE RECHARGE<p>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjayePbXplxh7cD_nGBGjprQwCwkyVZg9p2A&s"><br>
+                     <a href="RechargeView.jsp"><button type="button" class="btn btn-dark">Recharge</button></a> 
+                  </center>
+            </div>
+            
+            <div class="cricket">
+                <center>
+                    <p>PAY BILLS<p>
+                     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbatL0nWkt6WzRMn7EqoIzZ25XAooz575GnA&s"><br>
+                     <a href="PayBill.html"><button type="button" class="btn btn-dark">Bills</button></a> 
+                  </center>
+            </div>
+            
+        </div>
+ </section>
+</section>
+</body>
+</html>
